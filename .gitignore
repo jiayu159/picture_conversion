@@ -6,4 +6,5 @@ venv/
 env/
 .pytest_cache/
 .streamlit/secrets.toml
-.DS_Store
+.DS_Storesmoke_server.log
+*.log
